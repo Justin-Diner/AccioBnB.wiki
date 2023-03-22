@@ -1,3 +1,3 @@
 Welcome to the MagicBnB Clone wiki!
 
-[Features](
+[Features](https://github.com/Justin-Diner/airbnb/wiki/Features)

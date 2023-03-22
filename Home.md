@@ -1,1 +1,3 @@
-Welcome to the airbnb wiki!
+Welcome to the MagicBnB Clone wiki!
+
+[Features](

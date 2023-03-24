@@ -83,5 +83,5 @@
 
 * `listing_id references listings`
 * `user_id` references users
-* `belongs_to user
+* `belongs_to user`
 * `belongs to  listing`

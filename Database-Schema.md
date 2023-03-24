@@ -1,3 +1,5 @@
+# users
+
 | **column Name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`             | bigint    | not null, primary key     |

@@ -43,7 +43,9 @@
 | `created_at`     | datetime  | not null              |
 | `updated_at`     | datetime  | not null              |
 
-* 
+* `host_id` references `users`
+* `belongs_to user`
+
 # reservations 
 
 | column name        | data type       | details               |
@@ -57,6 +59,11 @@
 | `total_price`        | float           | not null              |
 | `created_at`         | datetime        | not null          |
 | `updated_at`         | datetime        | not null          |
+
+* `user_id references users`
+* `listing_id references listings`
+* `belongs_to user`
+* `belongs_to listings`
 
 # reviews
 | column Name   | data type | details               |
@@ -73,3 +80,8 @@
 | `value`         | integer   | not null              |
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
+
+* `listing_id references listings`
+* `user_id` references users
+* `belongs_to user
+* `belongs to  listing`

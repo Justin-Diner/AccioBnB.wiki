@@ -11,7 +11,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-# Listings 
+# listings 
 
 | **column Name**    | **data type** | **details**               |
 |----------------|-----------|-----------------------|
@@ -34,3 +34,17 @@
 | `long`           | float     | not null              |
 | `created_at`     | datetime  | not null              |
 | `updated_at`     | datetime  | not null              |
+
+# reservations 
+
+| column name        | data type       | details               |
+|--------------------|-----------------|-----------------------|
+| id                 | bigint          | not null, primary key |
+| user_id            | bigint          | not null, foreign key |
+| listing_id         | bigint          | not null, foreign key |
+| num_guests         | integer         | not null              |
+| check_in           | date            | not null              |
+| check_out          | date            | not null              |
+| total_price        | float           | not null              |
+| created_at         | datetime        | not null          |
+| updated_at         | datetime        | not null          |

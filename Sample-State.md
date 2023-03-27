@@ -1,26 +1,25 @@
 ```js 
 {
-	entities: {
-		users: {
-			1: {
-				id: 1, 
-				first_name: "Harry",
-				last_name: "Potter", 
-				email: "HarryPotter@gmail.com", 
-				listings: [],
-				reservations:[1], 
-				guest_reservations: []
-				
-			}, 
-			2: {
-				id: 2, 
-				first_name: "Ronald",
-				last_name: "Weasley",
-				email: "RWeasley@gmail.com", 
-				listings: [1], 
-				reservations: [1],
-				guest_reservations: [1]
-			}
+  entities: {
+    users: {
+      1: {
+        id: 1, 
+	first_name: "Harry",
+	last_name: "Potter", 
+	email: "HarryPotter@gmail.com", 
+	listings: [],
+	reservations:[1], 
+	guest_reservations: []		
+       }, 
+      2: {
+`				id: 2, `
+				`first_name: "Ronald",`
+				`last_name: "Weasley",`
+				`email: "RWeasley@gmail.com", `
+				`listings: [1], `
+				`reservations: [1],`
+				`guest_reservations: [1]`
+			`}`
 		},
 		listings: {
 			1: {

@@ -43,28 +43,28 @@
 	}
       },
     reservations: {
-	1: {
-	  id: 1, 
-	  user_id: 2, 
-	  listing_id: 1, 
-	  num_guests: 9, 
-	  check_in: 2023-03-27, 
-          check_out: 2023-03-30, 
-	  total_price: 3300
+      1: {
+	id: 1, 
+        user_id: 2, 
+	listing_id: 1, 
+	num_guests: 9, 
+	check_in: 2023-03-27, 
+        check_out: 2023-03-30, 
+	total_price: 3300
 	}
        }, 
     reviews: {
-	 1: {
-	   id: 1, 
-	   listing_id: 1, 
-	   user_id: 1, 
-	   description: "My stay at the Burrow was amazing. It felt like home.",
-	   cleanliness: 4, 
-	   accuracy: 5, 
-	   communication: 3, 
-	   location: 2, 
-	   check_in: 5,
-	   value: 5
+      1: {
+	id: 1, 
+	listing_id: 1, 
+	user_id: 1, 
+	description: "My stay at the Burrow was amazing. It felt like home.",
+	cleanliness: 4, 
+	accuracy: 5, 
+	communication: 3, 
+	location: 2, 
+	check_in: 5,
+	value: 5
 	  }
          }
       }, 

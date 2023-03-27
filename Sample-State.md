@@ -41,7 +41,7 @@
 	 lat: 40.71, 
 	 long: 74.00
 	}
-      },
+     },
     reservations: {
       1: {
 	id: 1, 
@@ -52,7 +52,7 @@
         check_out: 2023-03-30, 
 	total_price: 3300
 	}
-       }, 
+      }, 
     reviews: {
       1: {
 	id: 1, 

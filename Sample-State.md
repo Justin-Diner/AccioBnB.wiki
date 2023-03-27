@@ -66,8 +66,8 @@
 	check_in: 5,
 	value: 5
 	  }
-         }
-      }, 
+       }
+    }, 
     ui: {
       loading: true/false,
       modal: true/false

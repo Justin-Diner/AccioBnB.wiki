@@ -13,9 +13,9 @@ All backend routes are nested within an api namespace.
 
 ## listings
 * ```POST /api/listings/:id``` - Create New Listing  
-* ```GET /api/listings``` - Get All Listings 
-* ```PATCH /api/listings/:id - Edit Listing 
-* ```DELETE /api/listings/:d - Delete Listing 
+* ```GET /api/listings``` - Get All Listings  
+* ```PATCH /api/listings/:id``` - Edit Listing   
+* ```DELETE /api/listings/:id``` - Delete Listing   
 
 ## reservations 
 ## reviews 

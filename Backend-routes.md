@@ -10,7 +10,7 @@ All backend routes are nested within an api namespace.
 * ```GET /api/users/:id``` - Retrieve Users Profile Information   
 * ```PATCH /api/users/:id``` - Edit Users Profile Information   
 * ```PUT /api/users/:id``` - Edit Users Profile Information   
-* ```DELETE  /api/users/:id``` - Delete User Profile   
+* ```DELETE /api/users/:id``` - Delete User Profile   
 ## listings
 ## reservations 
 ## reviews 

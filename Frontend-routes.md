@@ -4,3 +4,5 @@
   * Splash
 * ``/login``
   * SessionForm
+* ``/signup``
+  * SignUpForm

@@ -13,7 +13,7 @@
 * ``/signup``
   * SignUpForm
 
-*``/account-settings``
+* ``/account-settings``
   * Account Options Page
 
 * ``/users/:userId``

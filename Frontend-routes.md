@@ -1,1 +1,3 @@
-Frontend Routes Page
+# Frontend Routes
+
+* ``/``

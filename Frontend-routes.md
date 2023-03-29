@@ -2,5 +2,5 @@
 
 * ``/``
   * Splash
-* ``/login
+* ``/login``
   * SessionForm

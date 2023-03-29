@@ -2,13 +2,18 @@
 
 * ``/``
   * Splash
+
 * ``/login``
   * SessionForm
+
 * ``/signup``
   * SignUpForm
 
-* ``/users/:id``
+* ``/users/:userId``
   * User Profile
+  * Reservations 
 
-* ``/listings/:id``
+* ``/listings/:listingId``
   * Listing Page
+  * Reservation Form
+  * Reviews

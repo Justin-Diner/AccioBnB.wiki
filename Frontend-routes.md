@@ -7,5 +7,5 @@
 * ``/signup``
   * SignUpForm
 
-* ''/users/:id``
+* ``/users/:id``
   * User Profile

@@ -6,3 +6,6 @@
   * SessionForm
 * ``/signup``
   * SignUpForm
+
+* ''/users/:id``
+  * User Profile

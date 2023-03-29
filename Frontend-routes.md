@@ -4,6 +4,9 @@
   * Splash
   * Search
 
+* ``/location``
+  * Listing at a location
+
 * ``/login``
   * SessionForm
 

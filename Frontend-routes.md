@@ -2,6 +2,7 @@
 
 * ``/``
   * Splash
+  * Search
 
 * ``/login``
   * SessionForm

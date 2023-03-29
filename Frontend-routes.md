@@ -1,4 +1,4 @@
 # Frontend Routes
 
 * ``/``
-  * test
+  * Splash

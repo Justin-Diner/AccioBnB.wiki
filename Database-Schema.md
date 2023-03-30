@@ -1,8 +1,8 @@
 # **Postgres Database Schema**
 
-# users
+# `users`
 
-| `**column Name**`     | `**data type**` | `**details**`                   |
+| **column Name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`             | bigint    | not null, primary key     |
 | `first_name`      | string    | not null                  |

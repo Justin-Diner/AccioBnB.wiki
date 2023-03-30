@@ -20,7 +20,7 @@
   * User Profile
   * Reservations 
 
-* ``/users/:userId/edit
+* ``/users/:userId/edit``
   * User Edit Form Page
 
 * ``/listings/:listingId``

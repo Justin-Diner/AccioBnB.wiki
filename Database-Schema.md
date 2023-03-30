@@ -13,13 +13,13 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* index on `email, unique: true 
-* index on `session_token, unique true
+* index on `email, unique: true` 
+* index on `session_token, unique true`
 * `has_many listings`
 * `has_many reservations` 
 * `has_many reviews`
  
-# listings 
+# `listings` 
 
 | **column Name**    | **data type** | **details**               |
 |----------------|-----------|-----------------------|
@@ -46,7 +46,7 @@
 * `host_id` references `users`
 * `belongs_to user`
 
-# reservations 
+# `reservations` 
 
 | column name        | data type       | details               |
 |--------------------|-----------------|-----------------------|
@@ -60,12 +60,12 @@
 | `created_at`         | datetime        | not null          |
 | `updated_at`         | datetime        | not null          |
 
-* `user_id references users`
-* `listing_id references listings`
+* `user_id` references `users`
+* `listing_id` references `listings`
 * `belongs_to user`
 * `belongs_to listings`
 
-# reviews
+# `reviews`
 | column Name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`            | bigint    | not null, primary key |
@@ -81,7 +81,7 @@
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
 
-* `listing_id references listings`
-* `user_id` references users
+* `listing_id` references `listings`
+* `user_id` references `users`
 * `belongs_to user`
-* `belongs to  listing`
+* `belongs to listing`

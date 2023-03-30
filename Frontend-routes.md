@@ -4,8 +4,8 @@
   * Splash
   * Search
 
-* ``/location``
-  * Listing at a location
+* ``/:location``
+  * Lists listings based on location
 
 * ``/login``
   * SessionForm
@@ -19,9 +19,6 @@
 * ``/users/:userId``
   * User Profile
   * Reservations 
-
-* ``/users/:userId/edit``
-  * User Edit Form Page
 
 * ``/listings/:listingId``
   * Listing Page

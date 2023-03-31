@@ -32,8 +32,8 @@
 | `country`        | string    | not null              |
 | `property_type`  | string    | not null              |
 | `max_guests`     | integer   | not null              |
-| `nightly_price`  | integer   | not null              |
-| `cleaning_fee`   | integer   | not null              |
+| `nightly_price`  | float   | not null              |
+| `cleaning_fee`   | float   | not null              |
 | `description`    | text      | not null              |
 | `num_bathrooms`  | float     | not null              |
 | `num_bedrooms`   | integer   | not null              |

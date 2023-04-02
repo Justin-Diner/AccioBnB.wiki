@@ -1,4 +1,4 @@
-Welcome to the MagicBnB Clone wiki!
+Welcome to the AccioBnB (AirBnB Clone) wiki!
 
 [Live Page](https://github.com/Justin-Diner/airbnb/wiki/Home/_edit)
 
